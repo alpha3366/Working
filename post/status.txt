@@ -1,0 +1,2 @@
+account: _arena_._
+ERROR 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
