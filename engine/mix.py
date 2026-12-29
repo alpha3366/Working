@@ -105,7 +105,7 @@ G = {'knock': (knock, .8), 'heart': (heart, .55), 'boom': (boom, .7), 'sting': (
      'whoosh': (lambda d: flt(noise(.8), 250, 3200) * np.sin(np.pi * tt(.8) / .8) ** 2, .4), 'snap': (lambda d: flt(noise(.12), 700, 6000) * np.exp(-tt(.12) * 60), .5)}
 def hoot(f, d, g): t = tt(d); return g * (np.sin(TAU * f * t) + 0.25 * np.sin(TAU * 2 * f * t)) * np.sin(np.pi * t / d) ** 2
 def owl(d): o = np.zeros(int(2.2 * SR)); [put(o, hoot(f, l, g), a) for a, f, l, g in ((0, 390, 0.35, 0.8), (0.55, 370, 0.2, 0.6), (0.85, 360, 0.8, 1))]; return o + 0.03 * flt(noise(2.2), 250, 900)[:len(o)]
-def crow(d): o = np.zeros(int(1.8 * SR)); [put(o, voiced(np.linspace(520, 390, int(0.32 * SR)), ((1300, 220), (2400, 320)), 0.9, 0.3) * env(int(0.32 * SR), 0.02, 0.1), a) for a in (0, 0.55, 1.1)]; return o
+def crow(d): o = np.zeros(int(1.8 * SR)); [put(o, voiced(np.linspace(520, 390, int(0.32 * SR)), ((1300, 220, 1), (2400, 320, 0.7)), 0.9, 0.3) * env(int(0.32 * SR), 0.02, 0.1), a) for a in (0, 0.55, 1.1)]; return o
 def crickets(d): d = d or 6; t = tt(d); return np.sin(TAU * 4300 * t) * (np.sin(TAU * 28 * t) > 0) * (np.sin(TAU * 1.7 * t) > 0.2)
 G.update({'owl': (owl, .3), 'crow': (crow, .35), 'crickets': (crickets, .07)})
 LONG = ('rain', 'fire', 'wind', 'crickets'); SHOCK = ('sting', 'shock', 'scream')
