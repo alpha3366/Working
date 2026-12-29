@@ -15,11 +15,11 @@ done='post/posted-'+os.path.basename(R['video'])+'.txt'
 if os.path.exists(done): log.append('ALREADY POSTED'); save(); raise SystemExit(0)
 log.append('account: '+call(B+I+'?fields=username').get('username','?')); save()
 cap=open(R['caption'],encoding='utf-8').read()
-c=call(B+I+'/media',p.urlencode({'media_type':'REELS','upload_type':'resumable','caption':cap,'share_to_feed':'true'}).encode())
-data=open(R['video'],'rb').read()
-call(c.get('uri') or 'https://rupload.facebook.com/ig-api-upload/v23.0/'+c['id'],data,{'offset':'0','file_size':str(len(data)),'Content-Type':'application/octet-stream'})
-log.append('uploaded'); save()
+url='https://raw.githubusercontent.com/'+os.environ['GITHUB_REPOSITORY']+'/'+os.environ['GITHUB_SHA']+'/'+R['video']
+c=call(B+I+'/media',p.urlencode({'media_type':'REELS','video_url':url,'caption':cap,'share_to_feed':'true'}).encode())
+log.append('container from link'); save()
 for _ in range(60):
+    time.sleep(5)
     s=call(B+c['id']+'?fields=status_code,status')
     if s.get('status_code')!='IN_PROGRESS': break
     time.sleep(10)
