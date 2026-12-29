@@ -1,0 +1,67 @@
+{
+ "title": "Chhe Chooriyan",
+ "part": 1,
+ "parts": 3,
+ "lead": 0.3,
+ "outro": 2.0,
+ "music": "dread",
+ "endCard": "*PART *2\nkal raat",
+ "colors": {
+  "narrator": "#ffffff",
+  "bahar": "#eaf3b8",
+  "andar": "#eaf3b8",
+  "asli": "#ffb3a0"
+ },
+ "lines": [
+  {
+   "who": "narrator",
+   "text": "दरवाज़े पे अम्मी हैं... और किचन में भी।",
+   "cap": "Darwaze pe *Ammi hain... | aur *kitchen mein bhi."
+  },
+  {
+   "who": "narrator",
+   "text": "आज शाम... अम्मी की एक चूड़ी टूटी थी।",
+   "cap": "Aaj shaam... | Ammi ki ek / *choori tooti thi."
+  },
+  {
+   "who": "narrator",
+   "text": "छह में से... पाँच बची थीं।",
+   "cap": "Chhe mein se... / *paanch bachi thin."
+  },
+  {
+   "who": "bahar",
+   "text": "सना... दरवाज़ा खोलो, बेटा।",
+   "cap": "Sana... *darwaza / kholo, beta."
+  },
+  {
+   "who": "andar",
+   "text": "मत खोलना। वो मैं नहीं हूँ।",
+   "cap": "Mat kholna. | Woh *main nahi hoon."
+  },
+  {
+   "who": "narrator",
+   "text": "मैंने झाँक कर... हाथ देखा।",
+   "cap": "Maine jhaank kar... / *haath dekha."
+  },
+  {
+   "who": "narrator",
+   "text": "छह चूड़ियाँ... ये अम्मी नहीं।",
+   "cap": "*Chhe chooriyan... | yeh Ammi *nahi."
+  },
+  {
+   "who": "andar",
+   "text": "शाबाश... अब इधर आओ।",
+   "cap": "Shabash... / ab *idhar aao."
+  },
+  {
+   "who": "narrator",
+   "text": "इसके हाथ में भी... छह।",
+   "cap": "Iske haath mein bhi... / *chhe."
+  },
+  {
+   "who": "asli",
+   "text": "सना... तूने जवाब क्यों दिया?",
+   "cap": "Sana... | tune *jawab / kyun diya?"
+  }
+ ]
+}
