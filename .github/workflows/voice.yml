@@ -1,7 +1,7 @@
 name: voice
 on:
   push:
-    paths: ['voice/request.txt']
+    paths: ['voice/request.json']
   workflow_dispatch:
 permissions:
   contents: write
@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: rm -f voice/voice.wav voice/status.txt
+      - run: rm -rf voice/voice.wav voice/status.txt voice/lines
       - run: python3 scripts/tts.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
