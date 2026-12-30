@@ -1,0 +1,35 @@
+name: render
+on:
+  push:
+    paths: ['jobs/render.json']
+permissions:
+  contents: write
+jobs:
+  chunk:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        i: [0,1,2,3,4,5,6,7,8,9]
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/chunk.sh ${{ matrix.i }}
+        env:
+          ENGINE_KEY: ${{ secrets.ENGINE_KEY }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.i }}
+          path: out/*.mp4
+          retention-days: 1
+  join:
+    needs: chunk
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+          pattern: part-*
+          merge-multiple: true
+      - run: bash scripts/join.sh
+        env:
+          ENGINE_KEY: ${{ secrets.ENGINE_KEY }}

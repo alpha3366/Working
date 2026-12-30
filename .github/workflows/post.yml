@@ -1,16 +1,24 @@
 name: post
 on:
+  schedule:
+    - cron: '40 14 * * *'
   push:
-    paths: ['post/request.json']
+    paths: ['jobs/post-check.txt']
 permissions:
   contents: write
+concurrency: post
 jobs:
   instagram:
     runs-on: ubuntu-latest
     steps:
+      - if: github.event_name == 'schedule'
+        run: |
+          w=$(( $(date -d '15:00 UTC' +%s) - $(date +%s) )); if [ $w -gt 0 ]; then sleep $w; fi
       - uses: actions/checkout@v4
-      - run: rm -f post/status.txt
-      - run: python3 scripts/post.py
+        with:
+          ref: main
+      - run: echo "GITHUB_SHA=$(git rev-parse HEAD)" >> $GITHUB_ENV
+      - run: GITHUB_SHA=$(git rev-parse HEAD) python3 scripts/post.py
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -18,6 +26,6 @@ jobs:
         run: |
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
-          git add -A post
+          git add -A post queue
           git commit -m "post result" || exit 0
-          git push
+          git pull --rebase && git push

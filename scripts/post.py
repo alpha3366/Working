@@ -1,6 +1,11 @@
 import os,json,time,urllib.request as u,urllib.parse as p,urllib.error
 T=os.environ['IG_ACCESS_TOKEN'].strip(); I=os.environ['IG_USER_ID'].strip()
-R=json.load(open('post/request.json'))
+import glob
+os.makedirs('post',exist_ok=True)
+Q=sorted(glob.glob('queue/*.json'),key=os.path.getmtime)
+if not Q:
+    open('post/status.txt','w').write('queue empty, nothing posted\n'); raise SystemExit(0)
+R=json.load(open(Q[0]))
 B='https://graph.facebook.com/v23.0/'
 log=[]
 def save():
@@ -12,7 +17,7 @@ def call(url,data=None,headers=None):
     except urllib.error.HTTPError as e:
         log.append(f'ERROR {e.code} {e.read().decode(errors="replace")[:600]}'); save(); raise SystemExit(1)
 done='post/posted-'+os.path.basename(R['video'])+'.txt'
-if os.path.exists(done): log.append('ALREADY POSTED'); save(); raise SystemExit(0)
+if os.path.exists(done): os.remove(Q[0]); log.append('ALREADY POSTED'); save(); raise SystemExit(0)
 log.append('account: '+call(B+I+'?fields=username').get('username','?')); save()
 cap=open(R['caption'],encoding='utf-8').read()
 url='https://raw.githubusercontent.com/'+os.environ['GITHUB_REPOSITORY']+'/'+os.environ['GITHUB_SHA']+'/'+R['video']
@@ -25,5 +30,5 @@ for _ in range(60):
     time.sleep(10)
 if s.get('status_code')!='FINISHED': log.append('NOT POSTED '+json.dumps(s)); save(); raise SystemExit(1)
 m=call(B+I+'/media_publish',p.urlencode({'creation_id':c['id']}).encode())
-open(done,'w').write(m['id'])
+open(done,'w').write(m['id']); os.remove(Q[0])
 log.append('PUBLISHED '+call(B+m['id']+'?fields=permalink').get('permalink',m['id'])); save()
