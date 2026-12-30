@@ -14,5 +14,5 @@ call('PUT',B+'/ENGINE_KEY',{'encrypted_value':base64.b64encode(enc).decode(),'ke
 parts=[p for p in ('engine','data','script.json','people.js','lib.js','shots.js','cast.js') if os.path.exists(f'{proj}/{p}')]
 subprocess.run(f"tar czf - -C {proj} {' '.join(parts)} | openssl enc -aes-256-cbc -pbkdf2 -pass env:K -out /tmp/repo/bundle/project.enc",shell=True,check=True,env={**os.environ,'K':key})
 frames=round(json.load(open(f'{proj}/data/cues.json'))['shots'][-1]['t1']*30)
-json.dump({'name':name,'frames':frames,'mode':mode},open('/tmp/repo/jobs/render.json','w'))
+json.dump({'name':name,'frames':frames,'mode':mode,'t':secrets.token_hex(4)},open('/tmp/repo/jobs/render.json','w'))
 print('bundled',frames,'frames')
