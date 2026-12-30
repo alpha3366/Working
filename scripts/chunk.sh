@@ -1,5 +1,5 @@
 set -e
-i=$1; n=10
+i=$1; n=20
 mkdir -p work out && openssl enc -d -aes-256-cbc -pbkdf2 -pass env:ENGINE_KEY -in bundle/project.enc | tar xzf - -C work
 F=$(python3 -c "import json;print(json.load(open('jobs/render.json'))['frames'])")
 read a b <<<"$(python3 -c "print($F*$i//$n/30, $F*($i+1)//$n/30)")"
