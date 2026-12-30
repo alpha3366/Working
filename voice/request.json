@@ -1,52 +1,47 @@
 [
  {
-  "text": "दरवाज़े पे अम्मी हैं... और किचन में भी।",
+  "text": "जवाब दिया... तो वो अंदर आ जाती है।",
+  "voice": "Gacrux",
+  "style": "terrified mother whispering from hiding, shaky breath"
+ },
+ {
+  "text": "दोनों मुझे ढूँढ रही थीं।",
   "voice": "Kore",
   "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
  },
  {
-  "text": "आज शाम... अम्मी की एक चूड़ी टूटी थी।",
-  "voice": "Kore",
-  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
+  "text": "सना... कहाँ हो, बेटा?",
+  "voice": "Gacrux",
+  "style": "mother whispering urgently; unnaturally calm and flat, a little eerie"
  },
  {
-  "text": "छह में से... पाँच बची थीं।",
-  "voice": "Kore",
-  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
- },
- {
-  "text": "सना... दरवाज़ा खोलो, बेटा।",
+  "text": "सना... बस हाँ बोल दो।",
   "voice": "Gacrux",
   "style": "worried mother calling through a closed door at night; soft, warm, pleading"
  },
  {
-  "text": "मत खोलना। वो मैं नहीं हूँ।",
-  "voice": "Gacrux",
-  "style": "mother whispering urgently; unnaturally calm and flat, a little eerie"
- },
- {
-  "text": "मैंने झाँक कर... हाथ देखा।",
+  "text": "तभी याद आया... चूड़ी बाएँ हाथ की टूटी थी।",
   "voice": "Kore",
   "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
  },
  {
-  "text": "छह चूड़ियाँ... ये अम्मी नहीं।",
+  "text": "और ये पाँच चूड़ियाँ... दाएँ हाथ पे थीं।",
   "voice": "Kore",
   "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
  },
  {
-  "text": "शाबाश... अब इधर आओ।",
-  "voice": "Gacrux",
-  "style": "mother whispering urgently; unnaturally calm and flat, a little eerie"
- },
- {
-  "text": "इसके हाथ में भी... छह।",
+  "text": "मैंने इसका बायाँ हाथ देखा... छह।",
   "voice": "Kore",
   "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
  },
  {
-  "text": "सना... तूने जवाब क्यों दिया?",
+  "text": "तभी फ़ोन बजा... अम्मी।",
+  "voice": "Kore",
+  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
+ },
+ {
+  "text": "सना, मैं चूड़ी वाले के पास हूँ... घर में कौन बोल रहा है?",
   "voice": "Gacrux",
-  "style": "terrified mother whispering from hiding, shaky breath"
+  "style": "mother on a phone call from a busy shop; normal and cheerful at first, then suddenly confused and worried"
  }
 ]
