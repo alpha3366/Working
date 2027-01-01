@@ -1,76 +1,61 @@
 [
  {
-  "text": "रात के दो बजे... मैं भाग रही थी।",
-  "voice": "Kore",
-  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
- },
- {
-  "text": "सना! चूड़ी वाले के पास आओ।",
-  "voice": "Gacrux",
-  "style": "mother on a phone call from a busy shop; normal and cheerful at first, then suddenly confused and worried"
- },
- {
-  "text": "पीछे देखा... उल्टे पाँव आ रहे थे।",
-  "voice": "Kore",
-  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
- },
- {
-  "text": "पुल पर... अम्मी खड़ी थीं।",
-  "voice": "Kore",
-  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
- },
- {
-  "text": "आओ बेटा... घर चलें।",
-  "voice": "Gacrux",
-  "style": "mother whispering urgently; unnaturally calm and flat, a little eerie"
- },
- {
-  "text": "पर कलाई पर... एक भी चूड़ी नहीं।",
-  "voice": "Kore",
-  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
- },
- {
-  "text": "बेटी... ये चूड़ी कुएँ वाली की है।",
-  "voice": "Algenib",
-  "style": "very old bangle seller; slow, raspy, grave warning"
- },
- {
-  "text": "तेरी माँ ने... वादा किया था।",
-  "voice": "Algenib",
-  "style": "very old bangle seller; slow, raspy, grave warning"
- },
- {
-  "text": "औलाद नहीं थी... मैंने कुएँ से माँगी।",
+  "text": "सना... तेरे पाँव उल्टे क्यों हैं?",
   "voice": "Gacrux",
   "style": "terrified mother whispering from hiding, shaky breath"
  },
  {
-  "text": "उसने कहा... सात साल बाद लूँगी।",
+  "text": "नीचे देखा... और सब याद आ गया।",
+  "voice": "Kore",
+  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
+ },
+ {
+  "text": "कुएँ से जो बच्ची निकली थी... वो मैं थी। चुड़ैल की बेटी।",
+  "voice": "Kore",
+  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
+ },
+ {
+  "text": "अम्मी... मुझे निकालो। असली सना मैं हूँ।",
+  "voice": "Leda",
+  "style": "frightened little girl calling up from deep inside a well; pleading, trembling, echoing"
+ },
+ {
+  "text": "दूर हो जा!",
   "voice": "Gacrux",
   "style": "terrified mother whispering from hiding, shaky breath"
  },
  {
-  "text": "सात साल पूरे... अब तू मेरी है।",
-  "voice": "Gacrux",
-  "style": "terrifying witch; slow, low, rasping whisper that turns into menace"
- },
- {
-  "text": "मैंने आख़िरी चूड़ी... तोड़ दी।",
+  "text": "लोहे से मेरी खाल जलने लगी।",
   "voice": "Kore",
   "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
  },
  {
-  "text": "नहीं... नहीं!",
-  "voice": "Gacrux",
-  "style": "terrifying witch; slow, low, rasping whisper that turns into menace"
- },
- {
-  "text": "सुबह हुई... सब ख़त्म था।",
+  "text": "फिर भी मैंने रस्सी पकड़ी... और कुएँ में उतर गई।",
   "voice": "Kore",
   "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
  },
  {
-  "text": "अम्मी बोलीं... तेरे पाँव उल्टे क्यों हैं?",
+  "text": "एक ऊपर जाएगी... एक मेरे पास रहेगी।",
+  "voice": "Gacrux",
+  "style": "terrifying witch; slow, low, rasping whisper that turns into menace"
+ },
+ {
+  "text": "मैंने असली सना को रस्सी थमा दी।",
+  "voice": "Kore",
+  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
+ },
+ {
+  "text": "लोहा फेंक दिया... तू भी मेरी बेटी है।",
+  "voice": "Gacrux",
+  "style": "terrified mother whispering from hiding, shaky breath"
+ },
+ {
+  "text": "अब घर में दो बेटियाँ हैं।",
+  "voice": "Kore",
+  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
+ },
+ {
+  "text": "बस एक के पाँव... आज भी उल्टे हैं।",
   "voice": "Kore",
   "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
  }
