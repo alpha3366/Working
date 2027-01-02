@@ -5,9 +5,8 @@ OK line 3 GEMINI_API_KEY gemini-3.8-flash-tts
 OK line 4 GEMINI_API_KEY_2 gemini-3.8-flash-tts
 OK line 5 GEMINI_API_KEY_3 gemini-3.8-flash-tts
 OK line 6 GEMINI_API_KEY gemini-3.8-flash-tts
-FAIL line 7 GEMINI_API_KEY_2 gemini-3.8-flash-tts 429
-OK line 7 GEMINI_API_KEY_3 gemini-3.8-flash-tts
-OK line 8 GEMINI_API_KEY_3 gemini-3.8-flash-tts
+OK line 7 GEMINI_API_KEY_2 gemini-3.8-flash-tts
+FAIL line 8 GEMINI_API_KEY_3 gemini-3.8-flash-tts 429
+OK line 8 GEMINI_API_KEY gemini-3.8-flash-tts
 OK line 9 GEMINI_API_KEY gemini-3.8-flash-tts
 OK line 10 GEMINI_API_KEY_2 gemini-3.8-flash-tts
-OK line 11 GEMINI_API_KEY_3 gemini-3.8-flash-tts
