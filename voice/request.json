@@ -1,62 +1,57 @@
 [
  {
-  "text": "सना... तेरे पाँव उल्टे क्यों हैं?",
+  "text": "रात को तीन बजे... झूला ख़ुद हिलता था।",
+  "voice": "Charon",
+  "style": "young village father telling a true story in Urdu-style Hindi; low, shaken, emotional, clear, natural pace"
+ },
+ {
+  "text": "गाँव ने कहा... चुड़ैल बच्चा लेने आती है।",
+  "voice": "Charon",
+  "style": "young village father telling a true story in Urdu-style Hindi; low, shaken, emotional, clear, natural pace"
+ },
+ {
+  "text": "दरवाज़े पर... लोहा लगा दो।",
+  "voice": "Algenib",
+  "style": "very old bangle seller; slow, raspy, grave warning"
+ },
+ {
+  "text": "उस रात मैंने देखा... उल्टे पाँव।",
+  "voice": "Charon",
+  "style": "young village father telling a true story in Urdu-style Hindi; low, shaken, emotional, clear, natural pace"
+ },
+ {
+  "text": "उसने बच्चे को उठाया नहीं... बस दूध रखा।",
+  "voice": "Charon",
+  "style": "young village father telling a true story in Urdu-style Hindi; low, shaken, emotional, clear, natural pace"
+ },
+ {
+  "text": "सो जा... मेरे लाल... सो जा।",
   "voice": "Gacrux",
-  "style": "terrified mother whispering from hiding, shaky breath"
+  "style": "a dead mother softly singing a lullaby; tender, sorrowful, breathy, slightly eerie"
  },
  {
-  "text": "नीचे देखा... और सब याद आ गया।",
-  "voice": "Kore",
-  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
+  "text": "वो लोरी... सिर्फ़ मेरी ज़ैनब गाती थी।",
+  "voice": "Charon",
+  "style": "young village father telling a true story in Urdu-style Hindi; low, shaken, emotional, clear, natural pace"
  },
  {
-  "text": "कुएँ से जो बच्ची निकली थी... वो मैं थी। चुड़ैल की बेटी।",
-  "voice": "Kore",
-  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
+  "text": "जो बच्चे को जन्म देते हुए... मर गई थी।",
+  "voice": "Charon",
+  "style": "young village father telling a true story in Urdu-style Hindi; low, shaken, emotional, clear, natural pace"
  },
  {
-  "text": "अम्मी... मुझे निकालो। असली सना मैं हूँ।",
-  "voice": "Leda",
-  "style": "frightened little girl calling up from deep inside a well; pleading, trembling, echoing"
+  "text": "हटो! आज इसे जला देंगे।",
+  "voice": "Algenib",
+  "style": "very old bangle seller; slow, raspy, grave warning"
  },
  {
-  "text": "दूर हो जा!",
-  "voice": "Gacrux",
-  "style": "terrified mother whispering from hiding, shaky breath"
+  "text": "मैंने कहा... ये चुड़ैल नहीं, माँ है।",
+  "voice": "Charon",
+  "style": "young village father telling a true story in Urdu-style Hindi; low, shaken, emotional, clear, natural pace"
  },
  {
-  "text": "लोहे से मेरी खाल जलने लगी।",
-  "voice": "Kore",
-  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
- },
- {
-  "text": "फिर भी मैंने रस्सी पकड़ी... और कुएँ में उतर गई।",
-  "voice": "Kore",
-  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
- },
- {
-  "text": "एक ऊपर जाएगी... एक मेरे पास रहेगी।",
-  "voice": "Gacrux",
-  "style": "terrifying witch; slow, low, rasping whisper that turns into menace"
- },
- {
-  "text": "मैंने असली सना को रस्सी थमा दी।",
-  "voice": "Kore",
-  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
- },
- {
-  "text": "लोहा फेंक दिया... तू भी मेरी बेटी है।",
-  "voice": "Gacrux",
-  "style": "terrified mother whispering from hiding, shaky breath"
- },
- {
-  "text": "अब घर में दो बेटियाँ हैं।",
-  "voice": "Kore",
-  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
- },
- {
-  "text": "बस एक के पाँव... आज भी उल्टे हैं।",
-  "voice": "Kore",
-  "style": "young Pakistani woman telling her own horror story in Urdu-style Hindi; hushed, frightened, clear, natural pace"
+  "text": "उस रात से... मैं दरवाज़ा खुला रखता हूँ।",
+  "voice": "Charon",
+  "style": "young village father telling a true story in Urdu-style Hindi; low, shaken, emotional, clear, natural pace"
  }
 ]
